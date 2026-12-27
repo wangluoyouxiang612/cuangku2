@@ -20,7 +20,7 @@ int compare_int(int a, int b)
 
 int main(void)
 {
-    int a = 200;
+    int a = 201;
     int b = 20;
 
     printf("比较结果：      %d\n", compare_int(a, b));
